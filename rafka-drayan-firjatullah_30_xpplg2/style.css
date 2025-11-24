@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    -webkit-text-fill-color: white;
+    border-color: grey;
+}
+
+body{
+    background-color: rgb(47, 46, 46);
+    
+}
+
+nav{
+    text-align: center;
+    background-color: gray;
+    box-sizing: border-box;
+    margin: 2rem;
+    border: 5px;
+    gap: 2rem;
+}
+
+button{
+    -webkit-text-fill-color: black;
+}
+
+.nav2{
+    text-align: center;
+    padding: 3rem;
+}
+
+#hero h1{
+    margin-left: 3rem;
+    margin-top: 3rem;
+}
+
+#hero p{
+    margin-left: 3rem;
+    padding: 1rem;
+}
+
+#hero img{
+    align-content: center;
+}
+
+.button{
+    margin-left: 3rem;
+}
+
+table{
+    background-color: gray ;
+    table-layout: auto;
+}
+
+.list{
+    text-align: center;
+    padding: 5rem;
+    list-style: none;
+}
+
+.button1{
+    text-align: right;
+    padding-right: 4rem;
+}
+
+.materi{
+    padding-top: 4rem;
+    text-align: center;
+}
+
+.container1{
+    box-sizing: border-box;
+    contain: content;
+    padding: 3%;
+    margin-top: 1%;
+    border-style: solid;
+    width: 292px;
+    font-size: larger;
+    border-color: gray;
+    text-align: left;
+    background-color: gray;
+}
+
+.container2{
+    box-sizing: border-box;
+    contain: content;
+    padding: 3%;
+    margin-top: 1%;
+    border-style: solid;
+    width: 292px;
+    font-size: larger;
+    border-color: gray;
+    text-align: left;
+    background-color: gray;
+}
+
+.container3{
+    box-sizing: border-box;
+    contain: content;
+    padding: 3%;
+    margin-top: 1%;
+    border-style: solid;
+    width: 292px;
+    font-size: larger;
+    border-color: gray;
+    text-align: left;
+    background-color: gray;
+}
+
+.footer{
+    margin-left: 2rem;
+}
+
+.footer p{
+    margin-top: 2rem;
+    margin-bottom: 15px;
+}
+
+.footer li{
+    list-style: none;
+}
+ 
+.footer1{
+    margin-left: 2rem;
+}
+
+.footer1 p{
+    margin-top: 2rem;
+    margin-bottom: 15px;
+}
+
+.footer1 li{
+    list-style: none;
+}
+
+.footer2{
+    margin-left: 2rem;
+}
+
+.footer2 p{
+    margin-top: 2rem;
+    margin-bottom: 15px;
+}
+
+.footer2 li{
+    list-style: none;
+}
